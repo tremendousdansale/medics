@@ -1,4 +1,4 @@
-# 💊 Medication Information Translator
+# 💊 TREMENDIX - Medication Information Translator
 
 A Streamlit based web application that retrieves official medication information from the FDA and uses AI to translate complex medical terminology into simple, easy-to-understand language for everyday users.
 

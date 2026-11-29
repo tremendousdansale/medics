@@ -8,7 +8,7 @@ import json
 
 # Page Configuration
 st.set_page_config(
-    page_title="Medication Information Translator",
+    page_title="TREMENDIX | AI Medication Translator",
     page_icon="💊",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -177,8 +177,11 @@ div.stButton > button:first-child:hover {
 </style>
 """, unsafe_allow_html=True)
 
-# ----------------- SIDEBAR: SEARCH HISTORY -----------------
+# ----------------- SIDEBAR: BRAND & SEARCH HISTORY -----------------
 with st.sidebar:
+    st.markdown("## 💊 TREMENDIX")
+    st.caption("AI Medication Information & Safety")
+    st.markdown("<hr style='margin: 8px 0 16px 0;'>", unsafe_allow_html=True)
     st.markdown("### 📋 Search History")
     
     history = load_history()
@@ -231,9 +234,9 @@ with st.sidebar:
 # ----------------- MAIN CONTENT: HERO -----------------
 st.markdown("""
 <div class="hero-wrapper">
-    <div class="hero-title">💊 Medication Information Translator</div>
+    <div class="hero-title">💊 TREMENDIX</div>
     <div class="hero-subtitle">
-        Search any medication to instantly get official FDA label data, recall safety status, and an AI-simplified patient explanation.
+        AI-Powered Medication Information Translator & Safety Checker. Translate complex drug labels into simple language and verify FDA recalls in real time.
     </div>
     <div class="badge-pill-container">
         <span class="badge-pill">🏛️ Official openFDA API</span>
@@ -396,4 +399,4 @@ with footer_col1:
     )
 
 with footer_col2:
-    st.caption("Developed by **NCAIR Cohort 36 Group 1**")
+    st.caption("**TREMENDIX** | NCAIR Cohort 36 Group 1")
